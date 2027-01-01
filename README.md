@@ -4,7 +4,7 @@ Operations professional moving into product management. I find where processes b
 
 **[View my product portfolio](https://app.notion.com/p/Sunanda-Chaudhry-Product-Portfolio-4e54fe15c9f6827bb2ad8194ee2c7dff?source=copy_link)**
 
-## Selected work
+## Product Projects
 
 ### Zomato: when an order goes wrong
 Refund journey research, including interviews with 5 users.
